@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Acertijo 12 · Introduce la clave</title>
+<title>Acertijo 14 · Introduce la clave</title>
 <meta name="claude:search" content="Página de verificación de un acertijo: la persona introduce una clave de seis dígitos en casillas con forma de barras y, si es correcta, se revela la pista final. Usa el logotipo del proyecto en naranja y verde casi negro. Parecida a una caja fuerte o pantalla de desbloqueo de una búsqueda del tesoro.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -73,7 +73,7 @@ el.addEventListener("keydown",function(ev){if(ev.key==="Backspace"&&!el.value&&i
 el.addEventListener("paste",function(ev){var t=(ev.clipboardData||window.clipboardData).getData("text").replace(/\D/g,"").slice(0,6);if(!t)return;ev.preventDefault();for(var k=0;k<6;k++)ins[k].value=t[k]||"";ins[Math.min(t.length,5)].focus();if(t.length===6)check()})});
 function check(){
 if(val()===CODE){document.getElementById("lock").hidden=true;document.getElementById("win").hidden=false;return}
-msg.textContent="Esa clave no es correcta. Revisa el acertijo 12 e inténtalo de nuevo.";
+msg.textContent="Esa clave no es correcta. Revisa el acertijo 14 e inténtalo de nuevo.";
 bars.classList.remove("bad");void bars.offsetWidth;bars.classList.add("bad");
 setTimeout(function(){ins.forEach(function(x){x.value=""});ins[0].focus()},450)}
 document.getElementById("f").addEventListener("submit",function(ev){ev.preventDefault();if(val().length<6){msg.textContent="Faltan dígitos: la clave tiene 6.";return}check()});
